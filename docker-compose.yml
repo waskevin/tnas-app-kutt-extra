@@ -1,0 +1,8 @@
+services:
+  app:
+    image: kutt/kutt:v3.2.6
+    ports:
+      - "3000"
+    volumes:
+      - ./app-data:/var/lib/kutt
+    restart: unless-stopped
